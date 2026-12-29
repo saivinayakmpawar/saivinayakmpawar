@@ -44,26 +44,38 @@ standards  : Exposure to AIS-156 and ARAI testing
 <summary><b>🔍 CAN Log Analyzer</b></summary>
 <br>
 
-Decodes CAN logs against a DBC file, finds missing messages, out-of-range signals and unknown IDs, estimates bus load and exports a report.
-`Python` `FastAPI` `cantools`
+A tool that turns raw CAN bus logs into a readable health report, using a DBC file to decode them.
+
+- 📥 Decodes CAN log messages and signals
+- ⚠️ Finds missing messages and unknown IDs
+- 📏 Flags out-of-range signal values
+- 📈 Estimates bus load
+- 📄 Exports the results as a report
+
+**Built with:** `Python` `FastAPI` `cantools`
 
 [▶ View code](https://github.com/saivinayakmpawar/can-log-analyzer)
 </details>
 
 <details>
-<summary><b>📊 EV Fleet Dashboard</b></summary>
+<summary><b>📊 EV Fleet Dashboard</b> 🚧 <i>In progress</i></summary>
 <br>
 
-A dashboard for monitoring electric vehicle fleet data.
-
-[▶ View code](https://github.com/saivinayakmpawar/ev-fleet-dashboard)
+A dashboard for monitoring electric vehicle fleet data. Currently being built.
 </details>
 
 <details>
 <summary><b>🌐 Portfolio Website</b></summary>
 <br>
 
-My personal portfolio, built with React.
+My personal site, presenting my EV R&D work.
+
+- 🔄 Retrofit kit research
+- ⚖️ Load cell sensing
+- 🎛️ Vehicle Control Unit development
+- 🛰️ Telematics
+
+**Built with:** `React` `Vite` · **Hosted on:** `Vercel`
 
 [▶ Visit website](https://saivinayak-portfolio.vercel.app)
 </details>
