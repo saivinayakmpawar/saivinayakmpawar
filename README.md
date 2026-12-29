@@ -57,11 +57,21 @@ A tool that turns raw CAN bus logs into a readable health report, using a DBC fi
 [▶ View code](https://github.com/saivinayakmpawar/can-log-analyzer)
 </details>
 
-<details>
-<summary><b>📊 EV Fleet Dashboard</b> 🚧 <i>In progress</i></summary>
+<details open>
+<summary><b>📊 EV Fleet Dashboard</b></summary>
 <br>
 
-A dashboard for monitoring electric vehicle fleet data. Currently being built.
+A full-stack fleet telematics dashboard, demonstrated with simulated vehicle data.
+
+- 🗺️ Live vehicle status and map tracking
+- 📈 Telemetry history charts
+- 🚨 Rule-based alerts for battery, temperature and faults
+- 🛣️ Automatic trip detection and CSV export
+- 🔐 Login with admin and viewer roles
+
+**Built with:** `React` `TypeScript` `Node.js` `Express` `PostgreSQL`
+
+[▶ View code](https://github.com/saivinayakmpawar/ev-fleet-dashboard)
 </details>
 
 <details>
