@@ -10,21 +10,21 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00d9ff,100:0f2027&height=3" width="100%" alt="" />
 
-## ⚡ About Me
+##  About Me
 I'm a Trainee at **Altener Solutions**, working on electronics, firmware and software for commercial electric three-wheelers.
 
-## 🔧 What I Work On
+## 🛺 What I Work On
 | Area | Work |
 |---|---|
-| 🧠 **Vehicle Control Unit** | Contributed to an STM32-based VCU: circuit design, firmware, testing and integration |
-| 📡 **Telematics** | GPS tracking and vehicle data logging to the cloud using ESP32, STM32 and GSM/GPS |
+| 🎛️ **Vehicle Control Unit** | Contributed to an STM32-based VCU: circuit design, firmware, testing and integration |
+| 🛰️ **Telematics** | GPS tracking and vehicle data logging to the cloud using ESP32, STM32 and GSM/GPS |
 | ⚖️ **Load Measurement** | Designed, developed and calibrated a load cell system end to end |
-| 🔁 **Retrofit R&D** | Researched and documented an electric three-wheeler retrofit kit |
-| 🧪 **Testing & Validation** | Component and vehicle testing, fault finding |
+| 🔄 **Retrofit R&D** | Researched and documented an electric three-wheeler retrofit kit |
+| ✅ **Testing & Validation** | Component and vehicle testing, fault finding |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00d9ff,100:0f2027&height=3" width="100%" alt="" />
 
-## 🧬 Technical Skills
+## 🛠️ Technical Skills
 ```yaml
 ev_systems : BMS and battery pack, motor controller, throttle mapping, charger, DC-DC, contactors
 protocols  : CAN / CAN-FD, UART, I2C, SPI, BLE, GSM, MQTT, OTA
@@ -41,7 +41,7 @@ standards  : Exposure to AIS-156 and ARAI testing
 
 ## 🚀 Projects
 <details open>
-<summary><b>🔌 CAN Log Analyzer</b></summary>
+<summary><b>🔍 CAN Log Analyzer</b></summary>
 <br>
 
 Decodes CAN logs against a DBC file, finds missing messages, out-of-range signals and unknown IDs, estimates bus load and exports a report.
@@ -51,7 +51,7 @@ Decodes CAN logs against a DBC file, finds missing messages, out-of-range signal
 </details>
 
 <details>
-<summary><b>🛺 EV Fleet Dashboard</b></summary>
+<summary><b>📊 EV Fleet Dashboard</b></summary>
 <br>
 
 A dashboard for monitoring electric vehicle fleet data.
@@ -71,3 +71,9 @@ My personal portfolio, built with React.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00d9ff,100:0f2027&height=3" width="100%" alt="" />
 
 <p align="center"><b>⚡ Building the electric future, one CAN frame at a time.</b></p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/saivinayakmpawar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
