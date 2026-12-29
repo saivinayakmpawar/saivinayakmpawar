@@ -10,7 +10,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00d9ff,100:0f2027&height=3" width="100%" alt="" />
 
-##  About Me
+## 🔋 Powering Three Wheels
 I'm a Trainee at **Altener Solutions**, working on electronics, firmware and software for commercial electric three-wheelers.
 
 ## 🛺 What I Work On
@@ -65,7 +65,7 @@ A dashboard for monitoring electric vehicle fleet data.
 
 My personal portfolio, built with React.
 
-[▶ View code](https://github.com/saivinayakmpawar/portfolio-react)
+[▶ Visit website](https://saivinayak-portfolio.vercel.app)
 </details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:00d9ff,100:0f2027&height=3" width="100%" alt="" />
